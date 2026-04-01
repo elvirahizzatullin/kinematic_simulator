@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Кінематика 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="panel">
+
+  <h2>Моделювання руху</h2>
+
+  <p>Початкова позиція</p>
+  <input type="number" id="x0" placeholder="x0" value="0">
+  <input type="number" id="y0" placeholder="y0" value="0">
+  <input type="number" id="z0" placeholder="z0" value="0">
+
+  <p>Кінематика</p>
+  <input type="number" id="v0" placeholder="v0" value="20">
+  <input type="number" id="accel" placeholder="a" value="-9.8">
+
+  <p>Кути</p>
+  <input type="number" id="theta" placeholder="θ" value="30">
+  <input type="number" id="phi" placeholder="φ" value="45">
+
+  <p>Час</p>
+  <input type="number" id="T" placeholder="T" value="5">
+  <input type="number" id="dt" placeholder="Δt" value="0.01">
+
+  <p>Колір</p>
+  <input type="color" id="trajColor" value="#00e5ff">
+
+  <button id="btnRun">Старт</button>
+  <button id="btnClear">Очистити</button>
+
+  <p id="errorMsg"></p>
+
+</div>
+
+<div id="viewport">
+  <canvas id="renderCanvas"></canvas>
+</div>
+
+<script src="https://cdn.babylonjs.com/babylon.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

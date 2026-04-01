@@ -75,6 +75,7 @@ function run() {
   trajectory.color = BABYLON.Color3.FromHexString(color);
 
   ball = BABYLON.MeshBuilder.CreateSphere('ball', {diameter: 2}, scene);
+
   index = 0;
 }
 
